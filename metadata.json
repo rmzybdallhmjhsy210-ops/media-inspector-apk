@@ -1,0 +1,6 @@
+{
+  "name": "Smart Local Media Inspector & Player",
+  "description": "Inspect binary magic bytes of extensionless local media folders, detect true container formats offline, filter batches, and play supported videos in the browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

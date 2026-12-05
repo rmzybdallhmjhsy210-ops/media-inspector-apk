@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">فاحص ومشغل الوسائط الذكي</string>
+    <string name="header_subtitle">تحليل البايتات السحرية ومشغل أصلي بدون إعادة تسمية</string>
+    <string name="btn_select_folder">اختيار مجلد</string>
+    <string name="folder_empty_hint">لم يتم اختيار مجلد — اختر مجلداً يحتوي على ملفات مرقمة أو بدون امتداد</string>
+    <string name="folder_summary_format">%1$s • %2$d ملف (%3$d فيديو)</string>
+    <string name="scanning_preparing">جاري فحص الترويسات في %1$s…</string>
+    <string name="scanning_progress">تم فحص %1$d / %2$d • %3$s</string>
+    <string name="player_empty_hint">اختر أي ملف من القائمة أدناه لفحص ترويسته وتشغيله مباشرة داخل التطبيق</string>
+    <string name="time_zero">00:00</string>
+    <string name="search_hint">ابحث بالاسم أو الرقم أو الصيغة (مثل 42، mp4، mkv)…</string>
+    <string name="filter_all">الكل</string>
+    <string name="filter_playable">قابل للتشغيل</string>
+    <string name="filter_other">صيغ أخرى</string>
+    <string name="filter_unknown">غير معروف</string>
+    <string name="filter_format_all">كل الصيغ</string>
+    <string name="results_count">عرض %1$d من %2$d</string>
+    <string name="inspector_title">فاحص ترويسة الملف (أول 128 بايت)</string>
+    <string name="signature_offset_label">موقع التوقيع: %1$s</string>
+
+    <string name="status_codec_error">ترميز غير مدعوم</string>
+    <string name="status_empty">ملف فارغ (0 B)</string>
+    <string name="status_unknown">بيانات غير معروفة</string>
+    <string name="status_image">صورة</string>
+    <string name="status_audio">صوت</string>
+    <string name="status_playable">يعمل بالمُشغل</string>
+    <string name="status_external_hint">يتطلب مشغلاً خارجياً</string>
+    <string name="status_ready">جاهز</string>
+
+    <string name="diag_unknown_title">ملف ثنائي غير معروف أو تالف</string>
+    <string name="diag_empty_body">هذا الملف فارغ (0 بايت) ولا يحتوي على ترويسة أو بيانات وسائط.</string>
+    <string name="diag_unknown_body">لم يتم العثور على توقيع فيديو أو صورة أو صوت معروف في أول 128 بايت (%1$s). قد يكون الملف مشفراً أو تالفاً.</string>
+    <string name="diag_codec_title">تم التعرف على %1$s — الترميز غير مدعوم أصلياً</string>
+    <string name="diag_codec_body">تم تحديد الحاوية عبر البايتات السحرية كـ %1$s (عند %2$s) دون تعديل الملف الأصلي، لكن مشغل Android المدمج لا يدعم ترميز الفيديو أو الصوت الداخلي. يمكنك حفظ نسخة بالامتداد المقترح (%3$s) لتشغيلها عبر مشغل خارجي مثل VLC.</string>
+    <string name="btn_export_copy">حفظ نسخة باسم %1$s</string>
+    <string name="exporting_copy">جاري حفظ نسخة بدون تعديل الملف الأصلي…</string>
+    <string name="export_success">تم حفظ النسخة بنجاح</string>
+    <string name="export_failed">فشل حفظ النسخة</string>
+
+    <string name="cd_play_pause">تشغيل أو إيقاف مؤقت</string>
+    <string name="cd_rewind">ترجيع 5 ثوانٍ</string>
+    <string name="cd_forward">تقديم 5 ثوانٍ</string>
+    <string name="cd_mute">كتم أو تشغيل الصوت</string>
+    <string name="cd_fullscreen">ملء الشاشة</string>
+    <string name="cd_image_preview">معاينة الصورة المكتشفة</string>
+</resources>
